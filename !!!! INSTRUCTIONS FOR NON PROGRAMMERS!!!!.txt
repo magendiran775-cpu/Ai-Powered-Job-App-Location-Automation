@@ -1,0 +1,6 @@
+1. Install Python 3.10 or later and Google Chrome.
+2. Open the inner project folder and double-click first_run.bat.
+3. Fill in the local setup page. Passwords and API tokens are saved in the Windows credential store.
+4. To use the assistant later, double-click run.bat and keep its command window open.
+5. Review and submit applications yourself in Chrome. The assistant does not submit them.
+6. For errors, see %LOCALAPPDATA%\VanmamOnAI\logs\vanmam.log and README.md.
